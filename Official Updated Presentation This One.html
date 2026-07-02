@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Presentation</title>
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f7fa;
+      padding: 20px;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+    h1 {
+      color: #1e3a8a;
+      text-align: center;
+      margin-bottom: 30px;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      color: #374151;
+    }
+    input, textarea, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 16px;
+      box-sizing: border-box;
+      background-color: white;
+    }
+    textarea {
+      height: 180px;
+      resize: vertical;
+    }
+    .button-container {
+      text-align: center;
+      margin-top: 30px;
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    button {
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .save-btn { background-color: #1e3a8a; color: white; }
+    .download-btn { background-color: #166534; color: white; }
+    .copy-btn { background-color: #2563eb; color: white; }
+    .delete-btn { background-color: #b91c1c; color: white; }
+    button:hover { opacity: 0.9; }
+</style>
+</head>
+<body>
+<h1>Presentation</h1>
+<form id="clientForm">
+<div class="form-group">
+<label>LOA:</label>
+<input id="loa" type="text"/>
+</div>
+<div class="form-group">
+<label>Client Name:</label>
+<input id="clientName" type="text"/>
+</div>
+<div class="form-group">
+<label>Phone Number:</label>
+<input id="phoneNumber" type="text"/>
+</div>
+<div class="form-group">
+<label>Email:</label>
+<input id="email" type="email"/>
+</div>
+<div class="form-group">
+<label>Property Address:</label>
+<input id="propertyAddress" type="text"/>
+</div>
+<div class="form-group">
+<label>URL:</label>
+<input id="url" type="text"/>
+</div>
+<div class="form-group">
+<label>Primary Residence:</label>
+<select id="primaryResidence">
+<option value=""></option>
+<option value="Yes">Yes</option>
+<option value="No">No</option>
+</select>
+</div>
+<div class="form-group">
+<label>Rate:</label>
+<input id="rate" type="text"/>
+</div>
+<div class="form-group">
+<label>Years Owned:</label>
+<input id="yearsOwned" type="text"/>
+</div>
+<div class="form-group">
+<label>Birthdate:</label>
+<input id="birthdate" placeholder="MM/DD/YYYY" type="text"/>
+</div>
+<div class="form-group">
+<label>Marital Status:</label>
+<select id="maritalStatus">
+<option value=""></option>
+<option value="Single">Single</option>
+<option value="Married">Married</option>
+<option value="Separated">Separated</option>
+</select>
+</div>
+<div class="form-group">
+<label>Credit Score:</label>
+<input id="creditScore" type="text"/>
+</div>
+<div class="form-group">
+<label>Income:</label>
+<input id="income" type="text"/>
+</div>
+<div class="form-group">
+<label>Place of Employment:</label>
+<input id="placeOfEmployment" type="text"/>
+</div>
+<div class="form-group">
+<label>Job Title:</label>
+<input id="jobTitle" type="text"/>
+</div>
+<div class="form-group">
+<label>Employment:</label>
+<select id="employment">
+<option value=""></option>
+<option value="W-2">W-2</option>
+<option value="Self-Employed (1099)">Self-Employed (1099)</option>
+<option value="Part-Time">Part-Time</option>
+<option value="Seasonal">Seasonal</option>
+<option value="Military (VA)">Military (VA)</option>
+<option value="Retired (Fixed Income)">Retired (Fixed Income)</option>
+</select>
+</div><div class="form-group"><label>Start Date:</label><input id="startDate" placeholder="MM/DD/YYYY" type="text"/></div>
+<div class="form-group">
+<label>Business Owner - Percentage Owned:</label>
+<input id="businessOwnerPercentageOwned" type="text"/>
+</div>
+<div class="form-group">
+<label>Mortgage Type:</label>
+<select id="mortgageType">
+<option value=""></option>
+<option value="Conventional">Conventional</option>
+<option value="FHA">FHA</option>
+<option value="VA">VA</option>
+<option value="USDA">USDA</option>
+</select>
+</div>
+<div class="form-group">
+<label>Refinance Type:</label>
+<select id="refinanceType">
+<option value=""></option>
+<option value="Cash-Out">Cash-Out</option>
+<option value="Rate &amp; Term">Rate &amp; Term</option>
+<option value="FHA Streamlline">FHA Streamlline</option>
+<option value="IRRRL">IRRRL</option>
+</select>
+</div>
+<div class="form-group">
+<label>Disability:</label>
+<select id="disability">
+<option value=""></option>
+<option value="Yes">Yes</option>
+<option value="No">No</option>
+</select>
+</div>
+<div class="form-group">
+<label>Percent Disability:</label>
+<input id="percentDisability" type="text"/>
+</div>
+<div class="form-group">
+<label>Improvements, Renovations, and Repairs:</label>
+<input id="improvementsRenovationsAndRepairs" type="text"/>
+</div>
+<div class="form-group">
+<label>Improvement Cost:</label>
+<input id="improvementCost" type="text"/>
+</div>
+<div class="form-group">
+<label>Last Refi:</label>
+<input id="lastRefi" type="text"/>
+</div>
+<div class="form-group">
+<label>Current Lender:</label>
+<input id="currentLender" type="text"/>
+</div>
+<div class="form-group">
+<label>Current Balance:</label>
+<input id="currentBalance" type="text"/>
+</div>
+<div class="form-group">
+<label>Home Value:</label>
+<input id="homeValue" type="text"/>
+</div>
+<div class="form-group">
+<label>Monthly Payment:</label>
+<input id="monthlyPayment" type="text"/>
+</div>
+<div class="form-group">
+<label>Mo Payment Include T&amp;I?:</label>
+<input id="moPaymentIncludeTI" type="text"/>
+</div>
+<div class="form-group">
+<label>Property Taxes:</label>
+<input id="propertyTaxes" type="text"/>
+</div>
+<div class="form-group">
+<label>Home Owners Insurance:</label>
+<input id="homeOwnersInsurance" type="text"/>
+</div>
+<div class="form-group">
+<label>HOA Fees:</label>
+<input id="hoaFees" type="text"/>
+</div>
+<div class="form-group">
+<label>Debt:</label>
+<input id="debt" type="text"/>
+</div>
+<div class="form-group">
+<label>Credit Cards:</label>
+<input id="creditCards" type="text"/>
+</div>
+<div class="form-group">
+<label>Car Payment:</label>
+<input id="carPayment" type="text"/>
+</div>
+<div class="form-group">
+<label>Other Debt 1:</label>
+<input id="otherDebt1" type="text"/>
+</div>
+<div class="form-group">
+<label>Other Debt 2:</label>
+<input id="otherDebt2" type="text"/>
+</div>
+<div class="form-group">
+<label>Names on Title:</label>
+<input id="namesOnTitle" type="text"/>
+</div>
+<div class="form-group">
+<label>Goals:</label>
+<input id="goals" type="text"/>
+</div>
+<div class="form-group">
+<label>Length of Mtg:</label>
+<input id="lengthOfMtg" type="text"/>
+</div>
+<div class="form-group">
+<label>Notes:</label>
+<textarea id="notes"></textarea>
+</div>
+<div class="form-group">
+<label>Follow Up Date/Time:</label>
+<input id="followUpDateTime" type="text"/>
+</div>
+</form>
+<div class="button-container">
+<button class="save-btn" onclick="saveData()">💾 Save in Browser</button>
+<button class="download-btn" onclick="downloadFile()">📥 Download as File</button>
+<button class="copy-btn" onclick="copyCleanVersion()">📋 Copy Clean Version</button>
+<button class="delete-btn" onclick="clearForm()">🗑️ Clear All</button>
+</div>
+<script>
+    window.onload = function() {
+      loadData();
+    };
+
+    function getFormFields() {
+      return Array.from(document.querySelectorAll('#clientForm input, #clientForm textarea, #clientForm select'));
+    }
+
+    function getLabelForField(field) {
+      const group = field.closest('.form-group');
+      const label = group ? group.querySelector('label') : null;
+      return label ? label.textContent.trim() : field.id;
+    }
+
+    function saveData() {
+      const data = {};
+      getFormFields().forEach(field => {
+        data[field.id] = field.value;
+      });
+      localStorage.setItem('clientPresentationData', JSON.stringify(data));
+      alert('✅ Data saved in browser!');
+    }
+
+    function loadData() {
+      const saved = localStorage.getItem('clientPresentationData');
+      if (saved) {
+        const data = JSON.parse(saved);
+        for (let key in data) {
+          const el = document.getElementById(key);
+          if (el) el.value = data[key] || '';
+        }
+      }
+    }
+
+    function formatFieldValue(field) {
+      if (field.id === 'birthdate' && field.value) {
+        const parts = field.value.split('-');
+        if (parts.length === 3) {
+          return `${parts[1]}/${parts[2]}/${parts[0]}`;
+        }
+      }
+      return field.value || 'N/A';
+    }
+
+    function buildCleanText(includeHeader = false) {
+      const lines = [];
+      if (includeHeader) {
+        lines.push('Presentation');
+        lines.push('====================================');
+      }
+      getFormFields().forEach(field => {
+        lines.push(`${getLabelForField(field)} ${formatFieldValue(field)}`);
+      });
+      if (includeHeader) {
+        lines.push('====================================');
+        lines.push(`Saved on: ${new Date().toLocaleString()}`);
+      }
+      return lines.join('\n');
+    }
+
+    function downloadFile() {
+      const text = buildCleanText(true);
+      const blob = new Blob([text], { type: 'text/plain' });
+      const link = document.createElement('a');
+      link.href = URL.createObjectURL(blob);
+      const clientName = document.getElementById('clientName')?.value || 'Client';
+      link.download = `${clientName}_Presentation.txt`;
+      link.click();
+    }
+
+    function copyCleanVersion() {
+      const text = buildCleanText(false);
+      navigator.clipboard.writeText(text).then(() => {
+        alert('✅ Clean version copied to clipboard!');
+      });
+    }
+
+    function clearForm() {
+      if (confirm("Are you sure you want to clear all information?")) {
+        document.getElementById("clientForm").reset();
+      }
+    }
+</script>
+</body>
+</html>
